@@ -1,2 +1,14 @@
-# Tp1-open-sience
-Analyse de courbes de croissance bactérienne 
+# Courbes de croissance bactérienne
+
+## Objectif
+Analyser l'évolution de la croissance bactérienne au cours du temps dans le cadre d'une démarche d'Open Science.
+
+## Description des données
+Mesures horaires de la densité optique à 600 nm (DO600) pendant 12 heures à partir du fichier `data/raw/croissance.csv` (souche sauvage, mutant et condition ampicilline).
+
+## Auteur
+Aougad farida
+Aliat Hamida 
+
+## Licence
+MIT License
